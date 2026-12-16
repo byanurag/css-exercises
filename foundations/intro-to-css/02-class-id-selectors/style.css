@@ -1,1 +1,10 @@
 /* Add CSS Styling */
+p{
+    background-color: hsla(0, 100%, 66%, 0.5);
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+    font-weight: 500;
+}
+.large-text{
+  font-size: 40px;
+  font-weight: 500;
+}
